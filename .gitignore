@@ -1,0 +1,30 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.secret
+
+# Terraform and Ansible local state
+.terraform/
+*.tfstate
+*.tfstate.*
+ansible/.vault_password
+
+# Kubernetes local files
+kubeconfig*
+*.kubeconfig
+
+# Application and tooling output
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+build/
+coverage/
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
